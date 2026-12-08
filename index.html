@@ -205,6 +205,11 @@ body{background:#080a0d;color:#f2f3f5}body.booting #app,body.booting #publicHome
  #app .section-links button{padding:14px}
 }
 
+
+/* Final polish: keyboard focus and reduced-motion support for refreshed workspace controls. */
+#app button:focus-visible,#app a:focus-visible,#app input:focus-visible,#app select:focus-visible,#app textarea:focus-visible{outline:2px solid #ff777b;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#app *,#app *:before,#app *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
 </style></head><body class="booting">
 <main id="publicHome" hidden>
   <header class="public-nav"><a class="public-brand" href="/"><img src="logo.png" alt=""> <span>AUTHENTIC<span>Z</span></span></a><nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#platform">Platform</a></nav><a class="public-login" href="/api/auth/login">Log in with Discord <span>↗</span></a></header>
