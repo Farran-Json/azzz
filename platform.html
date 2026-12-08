@@ -76,6 +76,11 @@ tr:hover td{background:#ffffff05}
  table{display:block;overflow-x:auto;white-space:nowrap}
 }
 
+
+/* Final polish: accessible focus states and motion preferences. */
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #ff777b;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
 </style></head><body><div class="wrap" id="root"></div>
 <script>
 "use strict";
